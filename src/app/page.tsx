@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef } from "react";
+import Image from "next/image";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
@@ -266,10 +267,11 @@ export default function Home() {
             loop
             muted
             playsInline
+            preload="auto"
             className="w-full h-full object-cover scale-[1.02]"
             poster="data:image/gif;base64,R0lGODlhAQABAIAAAAUEBAAAACwAAAAAAQABAAACAkQBADs="
           >
-            <source src="/assets/hero.mp4" type="video/mp4" />
+            <source src="https://www.pexels.com/download/video/10352450/" type="video/mp4" />
           </video>
           {/* Streetwear inspired color correction overlays */}
           <div className="absolute inset-0 bg-black/55 z-10" />
@@ -344,11 +346,13 @@ export default function Home() {
             {/* Card 1 - Parka */}
             <div className="grid-item w-[80vw] sm:w-[50vw] md:w-[36vw] shrink-0 flex flex-col group cursor-pointer">
               <div className="relative aspect-[4/5] md:aspect-[3/4] w-full overflow-hidden bg-zinc-900 border border-white/5">
-                <img
+                <Image
                   src="/assets/img1.jpg"
                   alt="BLKOUT Streetwear Lookbook Item 1"
-                  className="w-full h-full object-cover grayscale brightness-95 group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 ease-out"
-                  loading="lazy"
+                  fill
+                  sizes="(max-width: 640px) 80vw, (max-width: 768px) 50vw, 36vw"
+                  className="object-cover grayscale brightness-95 group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 ease-out"
+                  priority
                 />
                 <div className="absolute top-4 left-4 bg-black/80 px-3 py-1 font-space text-[9px] uppercase tracking-wider text-white border border-white/10">
                   New Arrival
@@ -370,11 +374,12 @@ export default function Home() {
             {/* Card 2 - Cargo (Offset Down) */}
             <div className="grid-item w-[80vw] sm:w-[50vw] md:w-[32vw] shrink-0 flex flex-col group cursor-pointer self-end md:translate-y-12">
               <div className="relative aspect-[3/4] w-full overflow-hidden bg-zinc-900 border border-white/5">
-                <img
+                <Image
                   src="/assets/img2.jpg"
                   alt="BLKOUT Streetwear Lookbook Item 2"
-                  className="w-full h-full object-cover grayscale brightness-95 group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 ease-out"
-                  loading="lazy"
+                  fill
+                  sizes="(max-width: 640px) 80vw, (max-width: 768px) 50vw, 32vw"
+                  className="object-cover grayscale brightness-95 group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 ease-out"
                 />
                 <div className="absolute top-4 left-4 bg-black/80 px-3 py-1 font-space text-[9px] uppercase tracking-wider text-white border border-white/10">
                   Limited Drop
@@ -396,11 +401,12 @@ export default function Home() {
             {/* Card 3 - Harness */}
             <div className="grid-item w-[80vw] sm:w-[50vw] md:w-[32vw] shrink-0 flex flex-col group cursor-pointer">
               <div className="relative aspect-[3/4] w-full overflow-hidden bg-zinc-900 border border-white/5">
-                <img
+                <Image
                   src="/assets/img3.jpg"
                   alt="BLKOUT Streetwear Lookbook Item 3"
-                  className="w-full h-full object-cover grayscale brightness-95 group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 ease-out"
-                  loading="lazy"
+                  fill
+                  sizes="(max-width: 640px) 80vw, (max-width: 768px) 50vw, 32vw"
+                  className="object-cover grayscale brightness-95 group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 ease-out"
                 />
               </div>
               <div className="flex justify-between items-start mt-5 font-space">
@@ -419,11 +425,12 @@ export default function Home() {
             {/* Card 4 - Hoodie (Offset Up) */}
             <div className="grid-item w-[80vw] sm:w-[50vw] md:w-[36vw] shrink-0 flex flex-col group cursor-pointer self-start md:-translate-y-12">
               <div className="relative aspect-[4/5] md:aspect-[3/4] w-full overflow-hidden bg-zinc-900 border border-white/5">
-                <img
+                <Image
                   src="/assets/img4.jpg"
                   alt="BLKOUT Streetwear Lookbook Item 4"
-                  className="w-full h-full object-cover grayscale brightness-95 group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 ease-out"
-                  loading="lazy"
+                  fill
+                  sizes="(max-width: 640px) 80vw, (max-width: 768px) 50vw, 36vw"
+                  className="object-cover grayscale brightness-95 group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 ease-out"
                 />
               </div>
               <div className="flex justify-between items-start mt-5 font-space">
@@ -442,11 +449,12 @@ export default function Home() {
             {/* Card 5 - Goggles */}
             <div className="grid-item w-[80vw] sm:w-[50vw] md:w-[32vw] shrink-0 flex flex-col group cursor-pointer">
               <div className="relative aspect-[3/4] w-full overflow-hidden bg-zinc-900 border border-white/5">
-                <img
+                <Image
                   src="/assets/img5.jpg"
                   alt="BLKOUT Streetwear Lookbook Item 5"
-                  className="w-full h-full object-cover grayscale brightness-95 group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 ease-out"
-                  loading="lazy"
+                  fill
+                  sizes="(max-width: 640px) 80vw, (max-width: 768px) 50vw, 32vw"
+                  className="object-cover grayscale brightness-95 group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 ease-out"
                 />
               </div>
               <div className="flex justify-between items-start mt-5 font-space">
@@ -465,11 +473,12 @@ export default function Home() {
             {/* Card 6 - Boot */}
             <div className="grid-item w-[80vw] sm:w-[50vw] md:w-[32vw] shrink-0 flex flex-col group cursor-pointer">
               <div className="relative aspect-[3/4] w-full overflow-hidden bg-zinc-900 border border-white/5">
-                <img
+                <Image
                   src="/assets/img6.jpg"
                   alt="BLKOUT Streetwear Lookbook Item 6"
-                  className="w-full h-full object-cover grayscale brightness-95 group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 ease-out"
-                  loading="lazy"
+                  fill
+                  sizes="(max-width: 640px) 80vw, (max-width: 768px) 50vw, 32vw"
+                  className="object-cover grayscale brightness-95 group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 ease-out"
                 />
               </div>
               <div className="flex justify-between items-start mt-5 font-space">
@@ -508,19 +517,21 @@ export default function Home() {
           {/* Black & White Model Images (slide up on scroll) */}
           <div className="manifesto-images grid grid-cols-2 gap-6 md:gap-12 max-w-3xl w-full my-16">
             <div className="manifesto-image-wrapper overflow-hidden bg-zinc-900 border border-white/5 aspect-[3/4]">
-              <img
+              <Image
                 src="/assets/img7.jpg"
                 alt="BLKOUT Model Image 7"
-                className="w-full h-full object-cover grayscale transition-transform duration-700 hover:scale-105"
-                loading="lazy"
+                fill
+                sizes="(max-width: 768px) 50vw, 33vw"
+                className="object-cover grayscale transition-transform duration-700 hover:scale-105"
               />
             </div>
             <div className="manifesto-image-wrapper overflow-hidden bg-zinc-900 border border-white/5 aspect-[3/4]">
-              <img
+              <Image
                 src="/assets/img8.jpg"
                 alt="BLKOUT Model Image 8"
-                className="w-full h-full object-cover grayscale transition-transform duration-700 hover:scale-105"
-                loading="lazy"
+                fill
+                sizes="(max-width: 768px) 50vw, 33vw"
+                className="object-cover grayscale transition-transform duration-700 hover:scale-105"
               />
             </div>
           </div>
